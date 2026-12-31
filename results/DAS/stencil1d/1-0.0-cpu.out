@@ -1,0 +1,58 @@
+--------------------------------------------------------------------------------
+CPU name:	Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz
+CPU type:	Intel Xeon Haswell EN/EP/EX processor
+CPU clock:	2.39 GHz
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+STRUCT,Info,3,,,,,,,
+CPU name:,Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz,,,,,,,,
+CPU type:,Intel Xeon Haswell EN/EP/EX processor,,,,,,,,
+CPU clock:,2.394216414 GHz,,,,,,,,
+TABLE,Group 1 Raw,ENERGY,7,,,,,,
+Event,Counter,Core 0,Core 1,Core 2,Core 3,Core 4,Core 5,Core 6,Core 7
+INSTR_RETIRED_ANY,FIXC0,31750469194,7867211,164668,307063,310976,0,0,766275
+CPU_CLK_UNHALTED_CORE,FIXC1,19995854238,7037584,1019238,672954,430620,0,0,380494
+CPU_CLK_UNHALTED_REF,FIXC2,15301868976,13392720,1890528,1341672,828360,0,0,752640
+TEMP_CORE,TMP0,38,37,36,36,38,38,35,37
+PWR_PKG_ENERGY,PWR0,240.9014,0,0,0,0,0,0,0
+PWR_PP0_ENERGY,PWR1,0,0,0,0,0,0,0,0
+PWR_DRAM_ENERGY,PWR3,39.3233,0,0,0,0,0,0,0
+TABLE,Group 1 Raw STAT,ENERGY,7,,,,,,
+Event,Counter,Sum,Min,Max,Avg,,,,
+INSTR_RETIRED_ANY STAT,FIXC0,31759885387,0,31750469194,3.969986e+09,,,,
+CPU_CLK_UNHALTED_CORE STAT,FIXC1,20005395128,0,19995854238,2500674391,,,,
+CPU_CLK_UNHALTED_REF STAT,FIXC2,15320074896,0,15301868976,1915009362,,,,
+TEMP_CORE STAT,TMP0,295,35,38,36.8750,,,,
+PWR_PKG_ENERGY STAT,PWR0,240.9014,0,240.9014,30.1127,,,,
+PWR_PP0_ENERGY STAT,PWR1,0,0,0,0,,,,
+PWR_DRAM_ENERGY STAT,PWR3,39.3233,0,39.3233,4.9154,,,,
+TABLE,Group 1 Metric,ENERGY,11,,,,,,
+Metric,Core 0,Core 1,Core 2,Core 3,Core 4,Core 5,Core 6,Core 7,
+Runtime (RDTSC) [s],9.8453,9.8453,9.8453,9.8453,9.8453,9.8453,9.8453,9.8453,
+Runtime unhalted [s],8.3517,0.0029,0.0004,0.0003,0.0002,0,0,0.0002,
+Clock [MHz],3128.6637,1258.1088,1290.7909,1200.8878,1244.6249,nan,nan,1210.3861,
+CPI,0.6298,0.8945,6.1897,2.1916,1.3847,nan,nan,0.4966,
+Temperature [C],38,37,36,36,38,38,35,37,
+Energy [J],240.9014,0,0,0,0,0,0,0,
+Power [W],24.4688,0,0,0,0,0,0,0,
+Energy PP0 [J],0,0,0,0,0,0,0,0,
+Power PP0 [W],0,0,0,0,0,0,0,0,
+Energy DRAM [J],39.3233,0,0,0,0,0,0,0,
+Power DRAM [W],3.9941,0,0,0,0,0,0,0,
+TABLE,Group 1 Metric STAT,ENERGY,11,,,,,,
+Metric,Sum,Min,Max,Avg,,,,,
+Runtime (RDTSC) [s] STAT,78.7624,9.8453,9.8453,9.8453,,,,,
+Runtime unhalted [s] STAT,8.3557,0,8.3517,1.0445,,,,,
+Clock [MHz] STAT,1210.3861,0,1210.3861,151.2983,,,,,
+CPI STAT,0.4966,0,0.4966,0.0621,,,,,
+Temperature [C] STAT,295,35,38,36.8750,,,,,
+Energy [J] STAT,240.9014,0,240.9014,30.1127,,,,,
+Power [W] STAT,24.4688,0,24.4688,3.0586,,,,,
+Energy PP0 [J] STAT,0,0,0,0,,,,,
+Power PP0 [W] STAT,0,0,0,0,,,,,
+Energy DRAM [J] STAT,39.3233,0,39.3233,4.9154,,,,,
+Power DRAM [W] STAT,3.9941,0,3.9941,0.4993,,,,,

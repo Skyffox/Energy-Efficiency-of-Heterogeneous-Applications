@@ -1,0 +1,68 @@
+--------------------------------------------------------------------------------
+CPU name:	Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz
+CPU type:	Intel Xeon Haswell EN/EP/EX processor
+CPU clock:	2.39 GHz
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+	Error: Divide by zero
+STRUCT,Info,3,,,,,,,,,,,,,,,
+CPU name:,Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz,,,,,,,,,,,,,,,,
+CPU type:,Intel Xeon Haswell EN/EP/EX processor,,,,,,,,,,,,,,,,
+CPU clock:,2.394346289 GHz,,,,,,,,,,,,,,,,
+TABLE,Group 1 Raw,ENERGY,7,,,,,,,,,,,,,,
+Event,Counter,Core 0,Core 1,Core 2,Core 3,Core 4,Core 5,Core 6,Core 7,Core 16,Core 17,Core 18,Core 19,Core 20,Core 21,Core 22,Core 23
+INSTR_RETIRED_ANY,FIXC0,110917587745,109505,481660,797080,57626,33560,0,0,79871783,7559744,698,0,0,0,0,0
+CPU_CLK_UNHALTED_CORE,FIXC1,56896116574,263552,2669388,1419614,244864,62778,0,0,47617172,6585338,10428,0,0,0,0,0
+CPU_CLK_UNHALTED_REF,FIXC2,43019571648,509112,5318280,2661648,489792,125544,0,0,35730816,12065040,20784,0,0,0,0,0
+TEMP_CORE,TMP0,46,39,40,36,38,36,36,39,46,39,40,36,38,36,35,39
+PWR_PKG_ENERGY,PWR0,992.6254,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PWR_PP0_ENERGY,PWR1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PWR_DRAM_ENERGY,PWR3,110.2019,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+TABLE,Group 1 Raw STAT,ENERGY,7,,,,,,,,,,,,,,
+Event,Counter,Sum,Min,Max,Avg,,,,,,,,,,,,
+INSTR_RETIRED_ANY STAT,FIXC0,111006499401,0,110917587745,6.937906e+09,,,,,,,,,,,,
+CPU_CLK_UNHALTED_CORE STAT,FIXC1,56954989708,0,56896116574,3.559687e+09,,,,,,,,,,,,
+CPU_CLK_UNHALTED_REF STAT,FIXC2,43076492664,0,43019571648,2.692281e+09,,,,,,,,,,,,
+TEMP_CORE STAT,TMP0,619,35,46,38.6875,,,,,,,,,,,,
+PWR_PKG_ENERGY STAT,PWR0,992.6254,0,992.6254,62.0391,,,,,,,,,,,,
+PWR_PP0_ENERGY STAT,PWR1,0,0,0,0,,,,,,,,,,,,
+PWR_DRAM_ENERGY STAT,PWR3,110.2019,0,110.2019,6.8876,,,,,,,,,,,,
+TABLE,Group 1 Metric,ENERGY,11,,,,,,,,,,,,,,
+Metric,Core 0,Core 1,Core 2,Core 3,Core 4,Core 5,Core 6,Core 7,Core 16,Core 17,Core 18,Core 19,Core 20,Core 21,Core 22,Core 23,
+Runtime (RDTSC) [s],32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,32.2938,
+Runtime unhalted [s],23.7627,0.0001,0.0011,0.0006,0.0001,2.621927e-05,0,0,0.0199,0.0028,4.355260e-06,0,0,0,0,0,
+Clock [MHz],3166.6751,1239.4812,1201.7869,1277.0462,1197.0167,1197.2876,nan,nan,3190.8591,1306.8817,1201.3204,nan,nan,nan,nan,nan,
+CPI,0.5130,2.4068,5.5421,1.7810,4.2492,1.8706,nan,nan,0.5962,0.8711,14.9398,nan,nan,nan,nan,nan,
+Temperature [C],46,39,40,36,38,36,36,39,46,39,40,36,38,36,35,39,
+Energy [J],992.6254,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Power [W],30.7373,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Energy PP0 [J],0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Power PP0 [W],0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Energy DRAM [J],110.2019,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+Power DRAM [W],3.4125,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+TABLE,Group 1 Metric STAT,ENERGY,11,,,,,,,,,,,,,,
+Metric,Sum,Min,Max,Avg,,,,,,,,,,,,,
+Runtime (RDTSC) [s] STAT,516.7008,32.2938,32.2938,32.2938,,,,,,,,,,,,,
+Runtime unhalted [s] STAT,23.7873,0,23.7627,1.4867,,,,,,,,,,,,,
+Clock [MHz] STAT,0,0,0,0,,,,,,,,,,,,,
+CPI STAT,0,0,0,0,,,,,,,,,,,,,
+Temperature [C] STAT,619,35,46,38.6875,,,,,,,,,,,,,
+Energy [J] STAT,992.6254,0,992.6254,62.0391,,,,,,,,,,,,,
+Power [W] STAT,30.7373,0,30.7373,1.9211,,,,,,,,,,,,,
+Energy PP0 [J] STAT,0,0,0,0,,,,,,,,,,,,,
+Power PP0 [W] STAT,0,0,0,0,,,,,,,,,,,,,
+Energy DRAM [J] STAT,110.2019,0,110.2019,6.8876,,,,,,,,,,,,,
+Power DRAM [W] STAT,3.4125,0,3.4125,0.2133,,,,,,,,,,,,,
